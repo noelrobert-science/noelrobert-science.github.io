@@ -1,0 +1,111 @@
+{
+ "s01": {
+  "title": "Five things on every graph",
+  "module": "Skill S1",
+  "src": "media/s01.mp4",
+  "dur": 204.2,
+  "chapters": []
+ },
+ "s03": {
+  "title": "A fair test and a results table",
+  "module": "Skill S3",
+  "src": "media/s03.mp4",
+  "dur": 190.1,
+  "chapters": []
+ },
+ "s04": {
+  "title": "Name the variables and plan it",
+  "module": "Skill S4",
+  "src": "media/s04.mp4",
+  "dur": 249.3,
+  "chapters": []
+ },
+ "s05": {
+  "title": "Read the story of a graph",
+  "module": "Skill S5",
+  "src": "media/s05.mp4",
+  "dur": 198.6,
+  "chapters": []
+ },
+ "s06-junior": {
+  "title": "Gradient: how steep is the line?",
+  "module": "Skill S6 · Junior cut",
+  "src": "media/s06-junior.mp4",
+  "dur": 255.8,
+  "chapters": []
+ },
+ "s06-senior": {
+  "title": "Gradient: how steep is the line?",
+  "module": "Skill S6 · Senior cut",
+  "src": "media/s06-senior.mp4",
+  "dur": 246.5,
+  "chapters": []
+ },
+ "s07-junior": {
+  "title": "What the shape tells you",
+  "module": "Skill S7 · Junior cut",
+  "src": "media/s07-junior.mp4",
+  "dur": 215.0,
+  "chapters": []
+ },
+ "s07-senior": {
+  "title": "What the shape tells you",
+  "module": "Skill S7 · Senior cut",
+  "src": "media/s07-senior.mp4",
+  "dur": 223.6,
+  "chapters": []
+ },
+ "s08-junior": {
+  "title": "Can you trust your results?",
+  "module": "Skill S8 · Junior cut",
+  "src": "media/s08-junior.mp4",
+  "dur": 191.3,
+  "chapters": []
+ },
+ "s08-senior": {
+  "title": "Can you trust your results?",
+  "module": "Skill S8 · Senior cut",
+  "src": "media/s08-senior.mp4",
+  "dur": 191.1,
+  "chapters": []
+ },
+ "s10": {
+  "title": "y = mx + c on your own graph",
+  "module": "Skill S10",
+  "src": "media/s10.mp4",
+  "dur": 194.5,
+  "chapters": []
+ },
+ "s11-junior": {
+  "title": "Write it up",
+  "module": "Skill S11 · Junior cut",
+  "src": "media/s11-junior.mp4",
+  "dur": 219.9,
+  "chapters": []
+ },
+ "s11-senior": {
+  "title": "Write it up",
+  "module": "Skill S11 · Senior cut",
+  "src": "media/s11-senior.mp4",
+  "dur": 294.3,
+  "chapters": []
+ },
+ "s12": {
+  "title": "Read any scale",
+  "module": "Skill S12",
+  "src": "media/s12.mp4",
+  "dur": 161.4,
+  "chapters": [],
+  "related": {
+   "title": "Reading a measuring cylinder",
+   "href": "../g7/play.html?c=g7-m1l2"
+  }
+ },
+ "s14": {
+  "title": "Sketch graphs",
+  "module": "Skill S14",
+  "src": "media/s14.mp4",
+  "dur": 194.2,
+  "chapters": []
+ }
+}
